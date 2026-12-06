@@ -2,10 +2,7 @@ const express = require('express');
 const app = express();
 app.get('/', (req, res) => res.send('Bot online!'));
 app.listen(process.env.PORT || 3000);
-const express = require('express');
-const app = express();
-app.get('/', (req, res) => res.send('Bot online!'));
-app.listen(process.env.PORT || 3000, () => console.log('Servidor ligado'));
+
 const { default: makeWASocket, useMultiFileAuthState, DisconnectReason, fetchLatestBaileysVersion, downloadContentFromMessage } = require('@whiskeysockets/baileys');
 const pino = require('pino');
 const fs = require('fs');
